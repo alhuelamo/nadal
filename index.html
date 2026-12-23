@@ -44,7 +44,7 @@ main{max-width:460px;margin:0 auto;padding:max(26px,env(safe-area-inset-top)) 22
 @keyframes cop{0%,28%{transform:none}42%{transform:scale(1.025,.93)}70%{transform:scale(.99,1.02)}}
 .obert,.tancat{transition:none}.tancat{opacity:0}
 .cop .obert{opacity:0}.cop .tancat{opacity:1}
-#basto,#manta,#marca,#brill{position:absolute;inset:0;pointer-events:none;will-change:transform}
+#basto,#manta,#marca{position:absolute;inset:0;pointer-events:none;will-change:transform}
 #basto{transform-origin:97% 6%;transform:rotate(16deg)}
 .cop #basto{animation:pica .38s cubic-bezier(.5,0,.4,1)}
 @keyframes pica{0%{transform:rotate(16deg)}32%{transform:rotate(-13deg)}100%{transform:rotate(16deg)}}
@@ -53,9 +53,6 @@ main{max-width:460px;margin:0 auto;padding:max(26px,env(safe-area-inset-top)) 22
 .fi #marca{animation-name:amunt}
 @keyframes amunt{0%{transform:none}50%{transform:translateY(-3%)}}
 .diu-aixeca,.fi .diu-pica{display:none}.fi .diu-aixeca{display:inline}
-#reflex{animation:llustre 3s ease-in-out infinite}
-@keyframes llustre{0%,25%{transform:none}75%,100%{transform:translateX(310px)}}
-.cop #brill,.pausa #brill,.aixeca #brill{visibility:hidden}
 .cop #marca,.pausa #marca,.aixeca #marca{visibility:hidden}
 .fi #basto{opacity:0;transition:opacity .3s}
 .cop #manta{animation:cop .38s ease-out;transform-origin:70% 100%}
@@ -159,10 +156,6 @@ main{max-width:460px;margin:0 auto;padding:max(26px,env(safe-area-inset-top)) 22
       <g fill="#fbf0d3" font-family="Fell,Georgia,serif" font-style="italic" text-anchor="middle" stroke="#fbf0d3" stroke-width=".8">
         <g class="diu-pica" font-size="46"><text x="309" y="160">pica</text><text x="311" y="194">aquí</text></g>
         <text class="diu-aixeca" x="310" y="179" font-size="41">aixeca’m</text></g></g></svg>
-    <svg id="brill" viewBox="0 0 400 270" aria-hidden="true">
-      <clipPath id="teixit"><path d="M235 90C282 80 338 84 377 95C392 131 398 200 395 256L372 260L342 261L310 261L278 261L246 260L233 254C226 200 226 140 235 90Z"/></clipPath>
-      <linearGradient id="llustre"><stop offset="0" stop-color="#fbf0d3" stop-opacity="0"/><stop offset=".5" stop-color="#fbf0d3" stop-opacity=".3"/><stop offset="1" stop-color="#fbf0d3" stop-opacity="0"/></linearGradient>
-      <g clip-path="url(#teixit)"><g id="reflex"><rect x="160" y="70" width="90" height="200" transform="skewX(-14)" fill="url(#llustre)"/></g></g></svg>
     <svg id="marca" viewBox="0 0 400 270" aria-hidden="true"><g filter="url(#boix)" fill="none" stroke="#1d2b26" stroke-width="5" stroke-linecap="round">
       <path class="diu-pica" d="M262 70L259 56M300 67L300 51M338 69L341 54M374 77L381 63M395 99L406 92M402 134L413 131"/>
       <path class="diu-aixeca" d="M264 66V30M253 42L264 28L275 42M310 62V18M297 32L310 16L323 32M356 67V31M345 43L356 29L367 43"/></g></svg>
