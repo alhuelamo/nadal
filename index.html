@@ -52,7 +52,7 @@ main{max-width:460px;margin:0 auto;padding:max(26px,env(safe-area-inset-top)) 22
 @keyframes crida{0%{transform:none}50%{transform:scale(1.035)}}
 .fi #marca{animation-name:amunt}
 @keyframes amunt{0%{transform:none}50%{transform:translateY(-3%)}}
-.diu-aixeca,.fi .diu-pica{display:none}.fi .diu-aixeca{display:inline}
+.diu-aixeca,.fi .diu-pica,.rombes,.picat .lletres,.fi .rombes{display:none}.picat:not(.fi) .rombes{display:inline}.fi .diu-aixeca{display:inline}
 .cop #marca,.pausa #marca,.aixeca #marca{visibility:hidden}
 .fi #basto{opacity:0;transition:opacity .3s}
 .cop #manta{animation:cop .38s ease-out;transform-origin:70% 100%}
@@ -153,8 +153,9 @@ main{max-width:460px;margin:0 auto;padding:max(26px,env(safe-area-inset-top)) 22
     <svg id="manta" viewBox="0 0 400 270" aria-hidden="true"><g filter="url(#boix)">
       <path d="M232 86C280 76 340 80 380 92C396 130 402 200 398 262L384 256L372 265L356 257L342 266L326 258L310 266L294 258L278 266L262 258L246 265L230 257C222 200 222 140 232 86Z" fill="#b9281c" stroke="#1d2b26" stroke-width="5" stroke-linejoin="round"/>
       <path d="M229 112C280 102 344 106 389 118M227 126C280 116 346 120 392 132M225 208C284 200 346 204 398 212M226 222C284 214 346 218 398 226" fill="none" stroke="#1d2b26" stroke-width="4"/>
+      <g class="rombes" stroke="#1d2b26"><path d="M228 168l14-20 14 19-14 20zM268 166l14-20 14 20-14 20zM308 167l14-20 14 20-14 20zM348 170l14-20 14 21-14 19z" fill="#fbf0d3" stroke-width="2.500"/><path d="M242 160v14M282 158v15M322 159v15M362 162v15" stroke-width="3"/></g>
       <g fill="#fbf0d3" font-family="Fell,Georgia,serif" font-style="italic" text-anchor="middle" stroke="#fbf0d3" stroke-width=".8">
-        <g class="diu-pica" font-size="46"><text x="309" y="160">pica</text><text x="311" y="194">aquí</text></g>
+        <g class="lletres" font-size="46"><text x="309" y="160">pica</text><text x="311" y="194">aquí</text></g>
         <text class="diu-aixeca" x="310" y="179" font-size="41">aixeca’m</text></g></g></svg>
     <svg id="marca" viewBox="0 0 400 270" aria-hidden="true"><g filter="url(#boix)" fill="none" stroke="#1d2b26" stroke-width="5" stroke-linecap="round">
       <path class="diu-pica" d="M262 70L259 56M300 67L300 51M338 69L341 54M374 77L381 63M395 99L406 92M402 134L413 131"/>
@@ -245,7 +246,7 @@ function pica() {
   if (ocupat) return;
   if (n === PASSOS.length) return aixeca();
   ocupat = true;
-  tio.classList.remove("cop"); void tio.offsetWidth; tio.classList.add("cop");
+  tio.classList.remove("cop"); void tio.offsetWidth; tio.classList.add("cop", "picat");
   toc();
   const [d, v] = PASSOS[n++];
   vers(v); deixa(d);
